@@ -33,12 +33,14 @@ function Hero() {
           >
             <p className="text-body-2 font-medium">View My Projects</p>
           </Button>
-          <Button
-            variant="primary"
-            className="text-accent-400 max-mobile:max-w-full h-fit w-full max-w-47.5"
-          >
-            <p className="text-body-2 font-medium">Download Resume</p>
-          </Button>
+          <a href="/monton.pdf" download>
+            <Button
+              variant="primary"
+              className="text-accent-400 max-mobile:max-w-full h-fit w-full max-w-47.5"
+            >
+              <p className="text-body-2 font-medium">Download Resume</p>
+            </Button>
+          </a>
         </div>
       </div>
       <div className="max-tablet:w-80 max-mobile-lg:hidden absolute top-0 right-0 -z-10 h-80 w-100">
