@@ -1,0 +1,33 @@
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-foreground text-sm leading-normal;
+    font-family: var(--font-popins);
+  }
+
+  h1 {
+    @apply text-3xl leading-tight font-semibold text-inherit;
+  }
+
+  h2 {
+    @apply text-2xl leading-tight font-semibold text-inherit;
+  }
+
+  h3 {
+    @apply text-xl font-medium text-inherit;
+  }
+
+  p {
+    @apply leading-relaxed text-inherit;
+  }
+}

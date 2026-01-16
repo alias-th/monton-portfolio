@@ -1,0 +1,9 @@
+@layer components {
+  .layout-container {
+    @apply max-mobile:px-4 mx-auto w-full max-w-max px-10;
+  }
+
+  .layout-landing {
+    @apply mx-auto w-full max-w-270 px-6;
+  }
+}
