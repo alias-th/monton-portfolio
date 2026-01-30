@@ -33,7 +33,7 @@ function Hero() {
           >
             <p className="text-body-2 font-medium">View My Projects</p>
           </Button>
-          <a href="/monton.pdf" download>
+          <a href="/monton_resume.pdf" download>
             <Button
               variant="primary"
               className="text-accent-400 max-mobile:max-w-full h-fit w-full max-w-47.5"
